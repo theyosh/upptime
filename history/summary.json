@@ -598,11 +598,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail1-theyosh-nl",
     "status": "down",
-    "uptime": "99.43%",
-    "uptimeDay": "79.44%",
-    "uptimeWeek": "81.73%",
-    "uptimeMonth": "87.32%",
-    "uptimeYear": "98.94%",
+    "uptime": "99.42%",
+    "uptimeDay": "78.79%",
+    "uptimeWeek": "81.63%",
+    "uptimeMonth": "87.14%",
+    "uptimeYear": "98.93%",
     "time": 133,
     "timeDay": 157,
     "timeWeek": 139,
@@ -619,7 +619,8 @@
       "2026-11-25": 751,
       "2026-11-28": 724,
       "2026-11-29": 298,
-      "2026-12-01": 727
+      "2026-12-01": 727,
+      "2026-12-02": 79
     }
   },
   {
@@ -629,9 +630,9 @@
     "slug": "mail2-theyosh-nl",
     "status": "down",
     "uptime": "98.61%",
-    "uptimeDay": "79.44%",
-    "uptimeWeek": "80.85%",
-    "uptimeMonth": "86.96%",
+    "uptimeDay": "79.07%",
+    "uptimeWeek": "80.80%",
+    "uptimeMonth": "86.79%",
     "uptimeYear": "97.42%",
     "time": 118,
     "timeDay": 144,
@@ -639,8 +640,7 @@
     "timeMonth": 119,
     "timeYear": 118,
     "dailyMinutesDown": {
-      "2026-07-27": 367,
-      "2026-07-26": 16,
+      "2026-07-27": 290,
       "2026-07-29": 109,
       "2026-07-30": 381,
       "2026-07-31": 244,
@@ -699,7 +699,8 @@
       "2026-11-26": 104,
       "2026-11-28": 716,
       "2026-11-29": 294,
-      "2026-12-01": 722
+      "2026-12-01": 722,
+      "2026-12-02": 75
     }
   },
   {
@@ -708,11 +709,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail3-theyosh-nl",
     "status": "down",
-    "uptime": "63.72%",
+    "uptime": "63.71%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "2.30%",
-    "uptimeYear": "32.68%",
+    "uptimeYear": "32.67%",
     "time": 146,
     "timeDay": 0,
     "timeWeek": 0,
@@ -944,7 +945,7 @@
       "2026-04-03": 1440,
       "2026-04-02": 1440,
       "2026-04-01": 1440,
-      "2026-12-02": 1123,
+      "2026-12-02": 1193,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
