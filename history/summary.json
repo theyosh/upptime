@@ -112,7 +112,7 @@
     "timeDay": 563,
     "timeWeek": 1401,
     "timeMonth": 1768,
-    "timeYear": 1695,
+    "timeYear": 1696,
     "dailyMinutesDown": {
       "2026-01-23": 25,
       "2026-02-07": 50,
@@ -268,7 +268,7 @@
     "timeDay": 660,
     "timeWeek": 792,
     "timeMonth": 860,
-    "timeYear": 823,
+    "timeYear": 824,
     "dailyMinutesDown": {
       "2026-02-07": 50,
       "2026-02-13": 39,
@@ -452,7 +452,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/weblate.theyosh.nl.ico",
     "slug": "weblate-server",
     "status": "up",
-    "uptime": "94.06%",
+    "uptime": "94.07%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "86.69%",
     "uptimeMonth": "71.95%",
@@ -461,7 +461,7 @@
     "timeDay": 604,
     "timeWeek": 733,
     "timeMonth": 743,
-    "timeYear": 792,
+    "timeYear": 793,
     "dailyMinutesDown": {
       "2025-12-29": 17,
       "2026-01-23": 24,
@@ -621,15 +621,15 @@
     "url": "mail1.theyosh.nl",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail1-theyosh-nl",
-    "status": "down",
-    "uptime": "98.94%",
-    "uptimeDay": "99.37%",
-    "uptimeWeek": "88.57%",
-    "uptimeMonth": "82.53%",
-    "uptimeYear": "97.96%",
+    "status": "up",
+    "uptime": "98.91%",
+    "uptimeDay": "83.27%",
+    "uptimeWeek": "86.27%",
+    "uptimeMonth": "82.00%",
+    "uptimeYear": "97.92%",
     "time": 133,
-    "timeDay": 104,
-    "timeWeek": 128,
+    "timeDay": 120,
+    "timeWeek": 129,
     "timeMonth": 132,
     "timeYear": 133,
     "dailyMinutesDown": {
@@ -655,7 +655,8 @@
       "2026-12-18": 49,
       "2026-12-22": 500,
       "2026-12-21": 474,
-      "2026-12-24": 9
+      "2026-12-25": 48,
+      "2026-12-24": 193
     }
   },
   {
@@ -663,15 +664,15 @@
     "url": "mail2.theyosh.nl",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail2-theyosh-nl",
-    "status": "down",
-    "uptime": "97.26%",
-    "uptimeDay": "99.66%",
-    "uptimeWeek": "88.73%",
-    "uptimeMonth": "59.59%",
-    "uptimeYear": "94.75%",
+    "status": "up",
+    "uptime": "97.24%",
+    "uptimeDay": "83.55%",
+    "uptimeWeek": "86.43%",
+    "uptimeMonth": "59.06%",
+    "uptimeYear": "94.71%",
     "time": 118,
-    "timeDay": 88,
-    "timeWeek": 114,
+    "timeDay": 106,
+    "timeWeek": 115,
     "timeMonth": 118,
     "timeYear": 118,
     "dailyMinutesDown": {
@@ -748,7 +749,8 @@
       "2026-12-18": 45,
       "2026-12-22": 496,
       "2026-12-21": 470,
-      "2026-12-24": 5
+      "2026-12-25": 48,
+      "2026-12-24": 189
     }
   },
   {
@@ -756,16 +758,16 @@
     "url": "mail3.theyosh.nl",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail3-theyosh-nl",
-    "status": "down",
-    "uptime": "62.37%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "66.28%",
-    "uptimeMonth": "16.63%",
-    "uptimeYear": "27.90%",
+    "status": "up",
+    "uptime": "62.36%",
+    "uptimeDay": "83.83%",
+    "uptimeWeek": "66.30%",
+    "uptimeMonth": "16.64%",
+    "uptimeYear": "27.86%",
     "time": 146,
-    "timeDay": 116,
-    "timeWeek": 135,
-    "timeMonth": 135,
+    "timeDay": 136,
+    "timeWeek": 137,
+    "timeMonth": 137,
     "timeYear": 144,
     "dailyMinutesDown": {
       "2026-03-01": 19,
@@ -1035,7 +1037,8 @@
       "2026-11-10": 1277,
       "2026-12-22": 492,
       "2026-12-21": 466,
-      "2026-12-24": 1
+      "2026-12-25": 48,
+      "2026-12-24": 185
     }
   }
 ]
