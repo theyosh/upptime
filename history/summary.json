@@ -258,7 +258,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/mastodon.theyosh.nl.ico",
     "slug": "mastodon-server",
     "status": "up",
-    "uptime": "87.90%",
+    "uptime": "87.91%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.26%",
@@ -365,7 +365,7 @@
     "slug": "cloud-server",
     "status": "up",
     "uptime": "89.58%",
-    "uptimeDay": "72.88%",
+    "uptimeDay": "80.34%",
     "uptimeWeek": "85.08%",
     "uptimeMonth": "67.84%",
     "uptimeYear": "90.20%",
@@ -615,11 +615,11 @@
     "url": "mail1.theyosh.nl",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail1-theyosh-nl",
-    "status": "up",
+    "status": "down",
     "uptime": "98.68%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "75.47%",
-    "uptimeMonth": "80.40%",
+    "uptimeDay": "99.38%",
+    "uptimeWeek": "75.38%",
+    "uptimeMonth": "80.38%",
     "uptimeYear": "97.45%",
     "time": 132,
     "timeDay": 103,
@@ -655,7 +655,8 @@
       "2026-12-29": 151,
       "2026-12-28": 277,
       "2026-12-30": 794,
-      "2026-12-31": 204
+      "2026-12-31": 204,
+      "2027-01-01": 9
     }
   },
   {
@@ -663,19 +664,18 @@
     "url": "mail2.theyosh.nl",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail2-theyosh-nl",
-    "status": "up",
+    "status": "down",
     "uptime": "97.09%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "75.71%",
-    "uptimeMonth": "57.71%",
-    "uptimeYear": "94.36%",
+    "uptimeDay": "99.66%",
+    "uptimeWeek": "75.66%",
+    "uptimeMonth": "57.70%",
+    "uptimeYear": "94.37%",
     "time": 118,
     "timeDay": 88,
     "timeWeek": 113,
     "timeMonth": 116,
     "timeYear": 118,
     "dailyMinutesDown": {
-      "2026-08-03": 68,
       "2026-08-04": 164,
       "2026-08-05": 346,
       "2026-08-06": 193,
@@ -752,7 +752,8 @@
       "2026-12-29": 151,
       "2026-12-28": 273,
       "2026-12-30": 786,
-      "2026-12-31": 204
+      "2026-12-31": 204,
+      "2027-01-01": 5
     }
   },
   {
@@ -760,13 +761,13 @@
     "url": "mail3.theyosh.nl",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail3-theyosh-nl",
-    "status": "up",
+    "status": "down",
     "uptime": "62.50%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "75.95%",
-    "uptimeMonth": "31.42%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "75.94%",
+    "uptimeMonth": "31.66%",
     "uptimeYear": "27.40%",
-    "time": 146,
+    "time": 145,
     "timeDay": 116,
     "timeWeek": 139,
     "timeMonth": 138,
@@ -1045,7 +1046,8 @@
       "2026-12-29": 151,
       "2026-12-28": 269,
       "2026-12-30": 777,
-      "2026-12-31": 204
+      "2026-12-31": 204,
+      "2027-01-01": 1
     }
   }
 ]
