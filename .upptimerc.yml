@@ -42,14 +42,14 @@ sites:
     url: mail1.theyosh.nl
     port: 25
     maxResponseTime: 10000
-  - name: Mail2.theyosh.nl
-    check: "tcp-ping"
-    url: mail2.theyosh.nl
-    port: 25
-    maxResponseTime: 10000
   - name: Mail3.theyosh.nl
     check: "tcp-ping"
     url: mail3.theyosh.nl
+    port: 25
+    maxResponseTime: 10000
+  - name: Mail4.theyosh.nl
+    check: "tcp-ping"
+    url: mail4.theyosh.nl
     port: 25
     maxResponseTime: 10000
     
